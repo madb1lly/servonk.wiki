@@ -28,13 +28,13 @@ Whilst not the intended targets of Servonk, porting to these devices/platforms w
 ## Other possibilities
 There are many other possible devices and platforms which could run Servonk, however work on these is unlikely to contribute much to the intended targets.
 * FirefoxOS devices with a working Gonk layer derived from Android L/5.0
- * The Sony Xperia Z3 Gonk-L build should work (leo-l)
- * Other devices with work-in-progress builds based on Android L include the Fairphone 2, Flame, Nexus 6, Nexus Player, Raspberry Pi 2B and Sony Xperia E3, M2, T2U, T3, Z1, Z1 Compact, Z2, Z2 Tablet (Wifi only and LTE variants), Z3 and Z3 Tablet.
+  * The Sony Xperia Z3 Gonk-L build should work (leo-l)
+  * Other devices with work-in-progress builds based on Android L include the Fairphone 2, Flame, Nexus 6, Nexus Player, Raspberry Pi 2B and Sony Xperia E3, M2, T2U, T3, Z1, Z1 Compact, Z2, Z2 Tablet (Wifi only and LTE variants) and Z3 Tablet.
 * FirefoxOS devices with a Gonk layer derived from Android KK/4.4 or earlier
- * Note that Fabrice did try to build for KK devices first but some dependencies like Spidermonkey would not compile. So, some work to be done to get this working.
+  * Note that Fabrice did try to build for KK devices first but some dependencies like Spidermonkey would not compile. So, some work to be done to get this working.
 * KaiOS phones, which use a Gonk layer derived from Android M/6.0...
 * AOSP earlier than O/8.0
- * This includes updating Gonk to work with M or N versions of AOSP
+  * This includes updating Gonk to work with M or N versions of AOSP
 * LineageOS/CyanogenMod bases earlier than 15.1
 * Smart TVs using FirefoxTV or Panasonic's My Home Screen.
 
