@@ -8,6 +8,8 @@ Using Gonk-L:
 Using Glutin:
 * Linux desktop Glutin
 
+To do: add links to the build instructions for each of the working devices.
+
 # Work in progress
 Nothing at present.
 
