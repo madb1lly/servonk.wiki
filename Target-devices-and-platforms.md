@@ -34,5 +34,6 @@ There are many other possible devices and platforms which could run Servonk, how
 * AOSP earlier than O/8.0
 ** This includes updating Gonk to work with M or N versions of AOSP
 * LineageOS/CyanogenMod bases earlier than 15.1
+* Smart TVs using FirefoxTV or Panasonic's My Home Screen.
 
 For discussion use this issue: [Target platforms and devices #13](https://github.com/fabricedesre/servonk/issues/13)
